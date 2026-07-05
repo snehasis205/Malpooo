@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Belated Birthday, Malpo ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(135deg,#090b20,#1a0938,#000);
+overflow-x:hidden;
+color:#fff;
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-2;
+}
+
+.overlay{
+position:fixed;
+inset:0;
+background:radial-gradient(circle,#ffffff08,transparent 70%);
+z-index:-1;
+}
+
+.hearts{
+position:fixed;
+width:100%;
+height:100%;
+pointer-events:none;
+overflow:hidden;
+}
+
+.heart{
+position:absolute;
+bottom:-30px;
+color:#ff4d88;
+animation:float linear forwards;
+opacity:.8;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0) scale(.5);
+opacity:0;
+}
+15%{
+opacity:1;
+}
+100%{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+}
+
+.container{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:30px;
+}
+
+.card{
+width:90%;
+max-width:900px;
+padding:50px;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(18px);
+border-radius:30px;
+border:1px solid rgba(255,255,255,.15);
+text-align:center;
+box-shadow:0 0 35px rgba(255,255,255,.08);
+}
+
+h1{
+font-family:"Great Vibes",cursive;
+font-size:72px;
+color:#ff9ac2;
+}
+
+h2{
+margin-top:10px;
+font-weight:400;
+}
+
+#typing{
+margin-top:25px;
+font-size:20px;
+min-height:70px;
+color:#ffe4ef;
+}
+
+button{
+margin-top:30px;
+padding:14px 35px;
+border:none;
+border-radius:40px;
+background:#ff4d88;
+color:#fff;
+cursor:pointer;
+font-size:17px;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px #ff4d88;
+}
+
+#letter{
+display:none;
+margin-top:35px;
+text-align:left;
+background:rgba(255,255,255,.05);
+padding:30px;
+border-radius:20px;
+line-height:1.9;
+animation:fade .8s;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.music{
+position:fixed;
+top:20px;
+right:20px;
+background:rgba(255,255,255,.15);
+padding:10px 18px;
+border-radius:40px;
+cursor:pointer;
+backdrop-filter:blur(10px);
+}
+
+footer{
+padding:30px;
+text-align:center;
+opacity:.7;
+}
+
+@media(max-width:700px){
+
+h1{
+font-size:48px;
+}
+
+.card{
+padding:30px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="stars"></canvas>
+
+<div class="overlay"></div>
+
+<div class="hearts"></div>
+
+<div class="music" onclick="toggleMusic()">🎵 Music</div>
+
+<audio id="bgMusic" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<div class="card">
+
+<h1>Happy Belated Birthday</h1>
+
+<h2>To the cutest <span style="color:#ffb3d1;">Malpo ❤️</span></h2>
+
+<div id="typing"></div>
+
+<button onclick="showLetter()">Open My Heart 💌</button>
+
+<div id="letter">
+
+<h2 style="text-align:center;color:#ff9ac2;">A Little Letter For You</h2>
+
+<br>
+
+Dear Malpo,
+
+<br><br>
+
+## 💌 For My Cutest Malpo ❤️
+
+Hey Malpo,
+
+I know this birthday wish is a little late, but I still wanted to make something that was made only for you.
+
+Happy Belated Birthday, my cutest Malpo. 🌸
+
+You know, every time I call you "Malpo," it makes me smile. It's such a tiny nickname, but somehow it reminds me of how cute you are. And every time you call me "Pancha," I can't help but laugh. Those little names have become our own language, and I wouldn't trade them for anything.
+
+This website isn't expensive, and it isn't perfect. But every word, every color, and every little animation here was chosen because I wanted to create something that would make you smile, even if it's just for a few minutes.
+
+I hope this new year of your life brings you endless happiness, good health, exciting adventures, and countless reasons to laugh. I hope every dream you're chasing finds its way to you.
+
+Please keep being the wonderful, kind, funny, and adorable person you are. The world is a much brighter place because you're in it.
+
+Thank you for being you.
+
+And if you ever forget how special you are, just come back to this little page. It will always be here to remind you.
+
+Once again...
+
+Happy Belated Birthday, my beautiful Malpo. ❤️
+
+With lots of love,
+
+Your Pancha 🌙
+I know this wish is a little late, but I still wanted to make something just for you.
+
+Birthdays are only one day, but someone as special as you deserves to feel celebrated far beyond that.
+
+I hope this new year of your life brings you countless smiles, peaceful moments, exciting adventures, and all the happiness your heart can hold.
+
+Never stop believing in yourself, because you have a light that makes people around you smile.
+
+Thank you for being exactly who you are.
+
+I hope this tiny website becomes one small memory that reminds you someone cared enough to build something with you in mind.
+
+Happy Belated Birthday once again.
+
+Keep smiling.
+
+❤️
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+Made with ❤️ especially for Malpo
+
+</footer>
+
+<script>
+
+const message="22 March may have passed, but celebrating someone wonderful never has an expiry date. This little page is just to make you smile. 🌸";
+
+let i=0;
+
+function type(){
+
+if(i<message.length){
+
+document.getElementById("typing").innerHTML+=message.charAt(i);
+
+i++;
+
+setTimeout(type,40);
+
+}
+
+}
+
+type();
+
+function showLetter(){
+
+document.getElementById("letter").style.display="block";
+
+window.scrollTo({
+top:document.body.scrollHeight,
+behavior:"smooth"
+});
+
+}
+
+function toggleMusic(){
+
+let music=document.getElementById("bgMusic");
+
+if(music.paused){
+
+music.play();
+
+}else{
+
+music.pause();
+
+}
+
+}
+
+const hearts=document.querySelector(".hearts");
+
+setInterval(()=>{
+
+const heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=(15+Math.random()*25)+"px";
+
+heart.style.animationDuration=(5+Math.random()*4)+"s";
+
+hearts.appendChild(heart);
+
+setTimeout(()=>heart.remove(),9000);
+
+},300);
+
+const canvas=document.getElementById("stars");
+const ctx=canvas.getContext("2d");
+
+function resize(){
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+}
+resize();
+
+window.addEventListener("resize",resize);
+
+const stars=[];
+
+for(let i=0;i<220;i++){
+
+stars.push({
+
+x:Math.random()*canvas.width,
+
+y:Math.random()*canvas.height,
+
+r:Math.random()*2,
+
+o:Math.random()
+
+});
+
+}
+
+function animate(){
+
+ctx.clearRect(0,0,canvas.width,canvas.height);
+
+for(let s of stars){
+
+ctx.beginPath();
+
+ctx.globalAlpha=.3+Math.sin(Date.now()/1000+s.o)*.7;
+
+ctx.fillStyle="white";
+
+ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+
+ctx.fill();
+
+}
+
+requestAnimationFrame(animate);
+
+}
+
+animate();
+
+</script>
+
+</body>
+</html>
